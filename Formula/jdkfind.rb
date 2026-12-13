@@ -1,8 +1,8 @@
 class Jdkfind < Formula
   desc "Locate installed JDKs across Windows, macOS and Linux"
   homepage "https://github.com/ghostflyby/JdkFind"
-  url "https://github.com/ghostflyby/JdkFind/archive/refs/tags/v0.10.0.tar.gz"
-  sha256 "f00875c08f437d0a6dc2b6d9170738de5ed7a2921b05153bd2a2bb5d9c447cf0"
+  url "https://github.com/ghostflyby/JdkFind/archive/refs/tags/v0.10.1.tar.gz"
+  sha256 "cd317afe1148abc4b3d0e77a36d7162fe76dcecf965fe49e472c753e0b5c8bab"
   license "Apache-2.0"
 
   livecheck do
